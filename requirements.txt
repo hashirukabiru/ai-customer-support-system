@@ -5,7 +5,7 @@ google-genai>=1.60.0
 python-dotenv>=1.0.0
 
 # UI Framework
-gradio>=4.0.0
+gradio>=4.44.0
 
 # Language processing
 langdetect>=1.0.9
