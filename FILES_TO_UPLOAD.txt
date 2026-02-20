@@ -1,0 +1,33 @@
+📦 FILES TO UPLOAD TO HUGGING FACE SPACES
+===========================================
+
+✅ REQUIRED FILES (Must upload these):
+
+1. app.py
+2. gradio_app.py
+3. gradio_app_demo.py
+4. requirements.txt
+5. config.py
+6. gemini_client.py
+7. prompt_templates.py
+8. language_utils.py
+9. sentiment_analyzer.py
+10. ticket_router.py
+11. utils.py
+12. README_HF.md  → RENAME to README.md after upload
+
+🔧 CONFIGURATION FILES:
+- .gitignore (optional but recommended)
+
+⚠️ DO NOT UPLOAD:
+- .env (contains your API key - NEVER upload this!)
+- test_*.py files
+- tmp_*.py files
+- *.md files (except README_HF.md renamed to README.md)
+- __pycache__/
+- *.pyc files
+
+📝 TOTAL FILES TO UPLOAD: 12 files
+
+💡 TIP: You can add your GEMINI_API_KEY later in Space Settings → Secrets
+      If you don't add it, the app will run in DEMO mode (which works great!)
