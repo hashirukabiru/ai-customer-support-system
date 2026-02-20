@@ -1,5 +1,6 @@
 # app.py - Main entry point for Hugging Face Spaces
 # This file will be automatically detected and run by Hugging Face
+# AI Customer Support System
 
 import os
 import sys
