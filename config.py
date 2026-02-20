@@ -13,9 +13,9 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
 if not GEMINI_API_KEY:
     print("⚠️  No API key found - running in DEMO mode")
 
-# Model configuration - Use Gemini 1.5 Flash (stable and widely available)
-# Note: google.genai uses model names WITHOUT the "models/" prefix
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+# Model configuration - Use Gemini 2.5 Flash (latest and best performance)
+# Note: google.genai client needs the FULL model name with "models/" prefix
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "models/gemini-2.5-flash")
 
 # Other settings
 MAX_RETRIES = 3
