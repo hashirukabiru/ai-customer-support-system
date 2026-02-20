@@ -26,10 +26,11 @@ if __name__ == "__main__":
     # Create and launch the app
     app = create_gradio_app()
     
-    # Launch with settings optimized for Hugging Face Spaces
+    # Launch with settings optimized for Hugging Face Spaces (free tier)
     app.launch(
         server_name="0.0.0.0",
         server_port=7860,  # HF Spaces default port
         share=False,
-        show_error=True
+        show_error=True,
+        max_threads=2,  # Limit threads to reduce memory usage
     )
