@@ -15,7 +15,7 @@ if not GEMINI_API_KEY:
     )
 
 # Model configuration - Use a stable default version
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "models/gemini-2.0-flash-exp")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "models/gemini-1.5-flash")
 
 # Other settings
 MAX_RETRIES = 3
