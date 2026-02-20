@@ -16,7 +16,7 @@ if not GEMINI_API_KEY:
 
 # Model configuration - Use Gemini 1.5 Flash (stable and widely available)
 # Note: google.genai uses model names WITHOUT the "models/" prefix
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-1.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 # Other settings
 MAX_RETRIES = 3
