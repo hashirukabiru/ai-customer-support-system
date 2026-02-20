@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+
+# Temporary files
+tmp_*
+temp_*
+untitled*
+Untitled*
+
+# Test files (keep test_model.py for setup verification)
+test_new_*.py
+tmp_*.py
+
+# Ignore Atlassian/Rovo metadata
+.atlassian/
+.rovodev/
+manifest.yml
+forge.remote.json
+
+# Ignore secrets and environment variables
+.env
+credentials.json
+
+# Ignore Python/Node junk
+__pycache__/
+node_modules/
+*.log
+

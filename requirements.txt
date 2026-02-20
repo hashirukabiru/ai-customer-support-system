@@ -1,0 +1,14 @@
+# requirements.txt
+
+# Core dependencies
+google-genai>=1.60.0
+python-dotenv>=1.0.0
+
+# UI Framework
+gradio>=4.0.0
+
+# Language processing
+langdetect>=1.0.9
+
+# Utilities
+typing-extensions>=4.0.0
